@@ -8,7 +8,7 @@ access-control-allow-origin: *
 access-control-allow-headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key,X-Amz-Security-Token
 x-amzn-errortype: UnauthorizedException
 x-cache: Error from cloudfront
-via: 1.1 1cfa619957dd238293586b667a0e70be.cloudfront.net (CloudFront)
+via: 1.1 <EDGE>.cloudfront.net (CloudFront)
 x-amz-cf-pop: SIN3-P5
 x-amz-cf-id: Ci7u6iu8oEUxkyWaTt-xpJgExjMjAIgaqtzgWu3_U1-KWknwUZtS9Q==
 
