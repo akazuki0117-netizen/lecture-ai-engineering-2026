@@ -1,0 +1,3 @@
+cloudfront_distribution_id = E13SQ5KXQ649IP
+model_id = us.amazon.nova-lite-v1:0
+aws_region = us-east-1
